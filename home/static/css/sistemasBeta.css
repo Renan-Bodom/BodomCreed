@@ -37,11 +37,27 @@
     max-width: 600px;
 }
 
+ .systems-section {
+    margin-top: 32px;
+}
+
+.systems-section-title {
+    color: var(--text);
+    font-family: var(--font-display);
+    font-size: 20px;
+    margin: 0 0 16px;
+}
+
 .systems-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-    margin-top: 24px;
+}
+
+@media (max-width: 700px) {
+    .systems-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
 }
 
 .system-card {
@@ -63,7 +79,11 @@
 }
 
 .system-icon {
-    font-size: 32px;
+    display: block;
+    height: 32px;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: left center;
 }
 
 .system-card h3 {
